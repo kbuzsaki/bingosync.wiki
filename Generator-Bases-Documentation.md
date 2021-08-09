@@ -39,10 +39,13 @@ The Simple generator, but only one goal starting with `Finish` is allowed on the
   {}, // zero-index is ignored
   // 25 difficulty buckets
   [
-    // Text shown on the bingo card
-    name: "",
-    // Type categories; multiple goals with the same type will not show up in the same bingo
-    types: [], // defaults to empty list
+    // goal
+    {
+      // Text shown on the bingo card
+      name: "",
+      // Type categories; multiple goals with the same type will not show up in the same bingo
+      types: [], // defaults to empty list
+    },
   ],
 ]
 ```
