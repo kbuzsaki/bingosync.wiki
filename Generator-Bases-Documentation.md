@@ -1,20 +1,30 @@
 # Isaac
 
+<sup>Documentation last updated: Aug 9 2021</sup>
+
 Undocumented
 
 # LADX
+
+<sup>Documentation last updated: Aug 9 2021</sup>
 
 Undocumented
 
 # Simple
 
+<sup>Documentation last updated: Aug 9 2021</sup>
+
 `bingoList` is an array of goal names. These goal names are randomly populated onto the bingo board.
 
 # Simple (ALttP)
 
+<sup>Documentation last updated: Aug 9 2021</sup>
+
 The Simple generator, but only one goal starting with `Finish` is allowed on the board.
 
 # SRL v5
+
+<sup>Documentation last updated: Aug 9 2021</sup>
 
 `bingoList` is a JS array with the following structure:
 
@@ -39,9 +49,13 @@ The Simple generator, but only one goal starting with `Finish` is allowed on the
 
 # SRL v5 (Blackout)
 
+<sup>Documentation last updated: Aug 9 2021</sup>
+
 SRL v5, but instead of checking bingos for synergies, it checks the whole board (for blackout bingo).
 
 # SRL v8
+
+<sup>Documentation last updated: Aug 9 2021</sup>
 
 Undocumented
 
@@ -49,9 +63,13 @@ Notes: Uses name/types system from SRL v5, but adds `child` tag (require `child`
 
 # SRL v8 (Subtypes)
 
+<sup>Documentation last updated: Aug 9 2021</sup>
+
 Undocumented
 
 # SynerGen
+
+<sup>Documentation last updated: Aug 9 2021</sup>
 
 `bingoList` is a JS object with the following structure:
 
